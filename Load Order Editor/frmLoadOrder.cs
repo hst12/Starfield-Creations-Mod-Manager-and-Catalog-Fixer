@@ -2452,6 +2452,7 @@ namespace hstCMM
             var rowColour = darkMode
                 ? System.Drawing.Color.SlateGray
                 : System.Drawing.Color.AntiqueWhite;
+            
 
             if (File.Exists(Tools.GetCatalogPath()))
                 json = File.ReadAllText(Tools.GetCatalogPath()); // Read Catalog

@@ -49,7 +49,7 @@ namespace hstCMM.Load_Order_Editor
             INILines.Add(@"[General]");
 
             if (chkSkipIntro.Checked)
-                INILines.Add("sIntroSequence=");
+                INILines.Add("sIntroSequence=0");
 
             if (chkMOTD.Checked)
                 INILines.Add("bEnableMessageOfTheDay=0");

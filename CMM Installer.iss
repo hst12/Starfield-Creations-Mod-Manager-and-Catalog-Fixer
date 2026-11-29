@@ -115,7 +115,7 @@ begin
     if WizardSilent then
       Exit;
 
-    MessageText := 'Creations Mod Manager requires the .NET 10 Desktop Runtime (x64).' + #13#10#13#10 +
+    MessageText := 'Creations Mod Manager requires the .NET 11 Desktop Runtime (x64).' + #13#10#13#10 +
       'On the Microsoft download page, choose the Windows x64 installer under .NET Desktop Runtime.' + #13#10 +
       'Install it, then run Setup again.' + #13#10#13#10 + RuntimeDownloadPage;
     if MsgBox(MessageText + #13#10#13#10 + 'Open the Microsoft download page now?',
