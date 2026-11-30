@@ -96,19 +96,20 @@
             updateAllProfilesToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             toolStripSeparator43 = new System.Windows.Forms.ToolStripSeparator();
             exploreToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
-            downloadsToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
-            toolStripMenuExploreAppData = new System.Windows.Forms.ToolStripMenuItem();
-            gameDirectoryToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             toolStripMenuExploreData = new System.Windows.Forms.ToolStripMenuItem();
+            gameDirectoryToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            toolStripMenuExploreAppData = new System.Windows.Forms.ToolStripMenuItem();
             toolStripMenuExploreGameDocs = new System.Windows.Forms.ToolStripMenuItem();
             savedGameToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            screenshotsToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            scriptLogsToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            toolStripSeparator64 = new System.Windows.Forms.ToolStripSeparator();
+            downloadsToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             sFSEPluginsToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             profileToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             modBackupsToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             appAppDataToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             toolStripMenuExploreCommon = new System.Windows.Forms.ToolStripMenuItem();
-            screenshotsToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
-            scriptLogsToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             toolStripSeparator2 = new System.Windows.Forms.ToolStripSeparator();
             toolStripMenuEditFiles = new System.Windows.Forms.ToolStripMenuItem();
             toolStripMenuEditPlugins = new System.Windows.Forms.ToolStripMenuItem();
@@ -911,101 +912,106 @@
             // 
             // exploreToolStripMenuItem
             // 
-            exploreToolStripMenuItem.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] { downloadsToolStripMenuItem, toolStripMenuExploreAppData, gameDirectoryToolStripMenuItem, toolStripMenuExploreData, toolStripMenuExploreGameDocs, savedGameToolStripMenuItem, sFSEPluginsToolStripMenuItem, profileToolStripMenuItem, modBackupsToolStripMenuItem, appAppDataToolStripMenuItem, toolStripMenuExploreCommon, screenshotsToolStripMenuItem, scriptLogsToolStripMenuItem });
+            exploreToolStripMenuItem.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] { toolStripMenuExploreData, gameDirectoryToolStripMenuItem, toolStripMenuExploreAppData, toolStripMenuExploreGameDocs, savedGameToolStripMenuItem, screenshotsToolStripMenuItem, scriptLogsToolStripMenuItem, toolStripSeparator64, downloadsToolStripMenuItem, sFSEPluginsToolStripMenuItem, profileToolStripMenuItem, modBackupsToolStripMenuItem, appAppDataToolStripMenuItem, toolStripMenuExploreCommon });
             exploreToolStripMenuItem.Name = "exploreToolStripMenuItem";
             exploreToolStripMenuItem.Size = new System.Drawing.Size(649, 44);
             exploreToolStripMenuItem.Text = "Explore";
             // 
-            // downloadsToolStripMenuItem
+            // toolStripMenuExploreData
             // 
-            downloadsToolStripMenuItem.Name = "downloadsToolStripMenuItem";
-            downloadsToolStripMenuItem.Size = new System.Drawing.Size(338, 44);
-            downloadsToolStripMenuItem.Text = "Downloads";
-            downloadsToolStripMenuItem.Click += downloadsToolStripMenuItem_Click;
-            // 
-            // toolStripMenuExploreAppData
-            // 
-            toolStripMenuExploreAppData.Name = "toolStripMenuExploreAppData";
-            toolStripMenuExploreAppData.Size = new System.Drawing.Size(338, 44);
-            toolStripMenuExploreAppData.Text = "Game AppData";
-            toolStripMenuExploreAppData.Click += toolStripMenuExploreAppData_Click;
+            toolStripMenuExploreData.Name = "toolStripMenuExploreData";
+            toolStripMenuExploreData.Size = new System.Drawing.Size(359, 44);
+            toolStripMenuExploreData.Text = "Game Data";
+            toolStripMenuExploreData.Click += toolStripMenuExploreData_Click;
             // 
             // gameDirectoryToolStripMenuItem
             // 
             gameDirectoryToolStripMenuItem.Name = "gameDirectoryToolStripMenuItem";
-            gameDirectoryToolStripMenuItem.Size = new System.Drawing.Size(338, 44);
+            gameDirectoryToolStripMenuItem.Size = new System.Drawing.Size(359, 44);
             gameDirectoryToolStripMenuItem.Text = "Game Directory";
             gameDirectoryToolStripMenuItem.Click += gameDirectoryToolStripMenuItem_Click;
             // 
-            // toolStripMenuExploreData
+            // toolStripMenuExploreAppData
             // 
-            toolStripMenuExploreData.Name = "toolStripMenuExploreData";
-            toolStripMenuExploreData.Size = new System.Drawing.Size(338, 44);
-            toolStripMenuExploreData.Text = "Game Data";
-            toolStripMenuExploreData.Click += toolStripMenuExploreData_Click;
+            toolStripMenuExploreAppData.Name = "toolStripMenuExploreAppData";
+            toolStripMenuExploreAppData.Size = new System.Drawing.Size(359, 44);
+            toolStripMenuExploreAppData.Text = "Game AppData";
+            toolStripMenuExploreAppData.Click += toolStripMenuExploreAppData_Click;
             // 
             // toolStripMenuExploreGameDocs
             // 
             toolStripMenuExploreGameDocs.Name = "toolStripMenuExploreGameDocs";
-            toolStripMenuExploreGameDocs.Size = new System.Drawing.Size(338, 44);
+            toolStripMenuExploreGameDocs.Size = new System.Drawing.Size(359, 44);
             toolStripMenuExploreGameDocs.Text = "Game Documents";
             toolStripMenuExploreGameDocs.Click += toolStripMenuExploreGameDocs_Click;
             // 
             // savedGameToolStripMenuItem
             // 
             savedGameToolStripMenuItem.Name = "savedGameToolStripMenuItem";
-            savedGameToolStripMenuItem.Size = new System.Drawing.Size(338, 44);
+            savedGameToolStripMenuItem.Size = new System.Drawing.Size(359, 44);
             savedGameToolStripMenuItem.Text = "Saved Games";
             savedGameToolStripMenuItem.Click += savedGameToolStripMenuItem_Click;
-            // 
-            // sFSEPluginsToolStripMenuItem
-            // 
-            sFSEPluginsToolStripMenuItem.Name = "sFSEPluginsToolStripMenuItem";
-            sFSEPluginsToolStripMenuItem.Size = new System.Drawing.Size(338, 44);
-            sFSEPluginsToolStripMenuItem.Text = "SFSE Plugins";
-            sFSEPluginsToolStripMenuItem.Click += sFSEPluginsToolStripMenuItem_Click;
-            // 
-            // profileToolStripMenuItem
-            // 
-            profileToolStripMenuItem.Name = "profileToolStripMenuItem";
-            profileToolStripMenuItem.Size = new System.Drawing.Size(338, 44);
-            profileToolStripMenuItem.Text = "Profiles";
-            profileToolStripMenuItem.Click += profileToolStripMenuItem_Click;
-            // 
-            // modBackupsToolStripMenuItem
-            // 
-            modBackupsToolStripMenuItem.Name = "modBackupsToolStripMenuItem";
-            modBackupsToolStripMenuItem.Size = new System.Drawing.Size(338, 44);
-            modBackupsToolStripMenuItem.Text = "Mod Backups";
-            modBackupsToolStripMenuItem.Click += modBackupsToolStripMenuItem_Click;
-            // 
-            // appAppDataToolStripMenuItem
-            // 
-            appAppDataToolStripMenuItem.Name = "appAppDataToolStripMenuItem";
-            appAppDataToolStripMenuItem.Size = new System.Drawing.Size(338, 44);
-            appAppDataToolStripMenuItem.Text = "App AppData";
-            appAppDataToolStripMenuItem.Click += appAppDataToolStripMenuItem_Click;
-            // 
-            // toolStripMenuExploreCommon
-            // 
-            toolStripMenuExploreCommon.Name = "toolStripMenuExploreCommon";
-            toolStripMenuExploreCommon.Size = new System.Drawing.Size(338, 44);
-            toolStripMenuExploreCommon.Text = "App Common";
-            toolStripMenuExploreCommon.Click += toolStripMenuExploreCommon_Click;
             // 
             // screenshotsToolStripMenuItem
             // 
             screenshotsToolStripMenuItem.Name = "screenshotsToolStripMenuItem";
-            screenshotsToolStripMenuItem.Size = new System.Drawing.Size(338, 44);
+            screenshotsToolStripMenuItem.Size = new System.Drawing.Size(359, 44);
             screenshotsToolStripMenuItem.Text = "Screenshots";
             screenshotsToolStripMenuItem.Click += screenshotsToolStripMenuItem_Click;
             // 
             // scriptLogsToolStripMenuItem
             // 
             scriptLogsToolStripMenuItem.Name = "scriptLogsToolStripMenuItem";
-            scriptLogsToolStripMenuItem.Size = new System.Drawing.Size(338, 44);
+            scriptLogsToolStripMenuItem.Size = new System.Drawing.Size(359, 44);
             scriptLogsToolStripMenuItem.Text = "Script Logs";
             scriptLogsToolStripMenuItem.Click += scriptLogsToolStripMenuItem_Click;
+            // 
+            // toolStripSeparator64
+            // 
+            toolStripSeparator64.Name = "toolStripSeparator64";
+            toolStripSeparator64.Size = new System.Drawing.Size(356, 6);
+            // 
+            // downloadsToolStripMenuItem
+            // 
+            downloadsToolStripMenuItem.Name = "downloadsToolStripMenuItem";
+            downloadsToolStripMenuItem.Size = new System.Drawing.Size(359, 44);
+            downloadsToolStripMenuItem.Text = "Downloads";
+            downloadsToolStripMenuItem.Click += downloadsToolStripMenuItem_Click;
+            // 
+            // sFSEPluginsToolStripMenuItem
+            // 
+            sFSEPluginsToolStripMenuItem.Name = "sFSEPluginsToolStripMenuItem";
+            sFSEPluginsToolStripMenuItem.Size = new System.Drawing.Size(359, 44);
+            sFSEPluginsToolStripMenuItem.Text = "SFSE Plugins";
+            sFSEPluginsToolStripMenuItem.Click += sFSEPluginsToolStripMenuItem_Click;
+            // 
+            // profileToolStripMenuItem
+            // 
+            profileToolStripMenuItem.Name = "profileToolStripMenuItem";
+            profileToolStripMenuItem.Size = new System.Drawing.Size(359, 44);
+            profileToolStripMenuItem.Text = "Profiles";
+            profileToolStripMenuItem.Click += profileToolStripMenuItem_Click;
+            // 
+            // modBackupsToolStripMenuItem
+            // 
+            modBackupsToolStripMenuItem.Name = "modBackupsToolStripMenuItem";
+            modBackupsToolStripMenuItem.Size = new System.Drawing.Size(359, 44);
+            modBackupsToolStripMenuItem.Text = "Mod Backups";
+            modBackupsToolStripMenuItem.Click += modBackupsToolStripMenuItem_Click;
+            // 
+            // appAppDataToolStripMenuItem
+            // 
+            appAppDataToolStripMenuItem.Name = "appAppDataToolStripMenuItem";
+            appAppDataToolStripMenuItem.Size = new System.Drawing.Size(359, 44);
+            appAppDataToolStripMenuItem.Text = "App AppData";
+            appAppDataToolStripMenuItem.Click += appAppDataToolStripMenuItem_Click;
+            // 
+            // toolStripMenuExploreCommon
+            // 
+            toolStripMenuExploreCommon.Name = "toolStripMenuExploreCommon";
+            toolStripMenuExploreCommon.Size = new System.Drawing.Size(359, 44);
+            toolStripMenuExploreCommon.Text = "App Common";
+            toolStripMenuExploreCommon.Click += toolStripMenuExploreCommon_Click;
             // 
             // toolStripSeparator2
             // 
@@ -3384,5 +3390,6 @@
         private System.Windows.Forms.DataGridViewTextBoxColumn LastModified;
         private System.Windows.Forms.ToolStripMenuItem fullScreenToolStripMenuItem;
         private System.Windows.Forms.ToolStripMenuItem createEmptyESMToolStripMenuItem;
+        private System.Windows.Forms.ToolStripSeparator toolStripSeparator64;
     }
 }
