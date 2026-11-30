@@ -2452,7 +2452,7 @@ namespace hstCMM
             var rowColour = darkMode
                 ? System.Drawing.Color.SlateGray
                 : System.Drawing.Color.AntiqueWhite;
-            
+
 
             if (File.Exists(Tools.GetCatalogPath()))
                 json = File.ReadAllText(Tools.GetCatalogPath()); // Read Catalog
@@ -7724,6 +7724,12 @@ This function is only meant to be used on mods with empty .esm files",
             string esm = Interaction.InputBox("ESM Name:", "Create ESM");
             if (!string.IsNullOrEmpty(esm))
                 File.Copy(Path.Combine(Tools.CommonFolder, "dummy.esm"), Path.Combine(frmLoadOrder.GamePath, "Data", esm + ".esm"));
+        }
+
+        private void lOOTDebugLogToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            Tools.OpenFile(System.IO.Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData),
+                $"LOOT\\LOOTDebugLog.txt"));
         }
     }
 }

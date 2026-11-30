@@ -91,12 +91,12 @@ namespace hstCMM.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized resource of type System.Byte[].
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
         /// </summary>
-        public static byte[] Loot {
+        public static System.Drawing.Bitmap LOOT {
             get {
-                object obj = ResourceManager.GetObject("Loot", resourceCulture);
-                return ((byte[])(obj));
+                object obj = ResourceManager.GetObject("LOOT", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
             }
         }
         
