@@ -220,6 +220,7 @@
             rowHighlightToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             toolStripSeparator56 = new System.Windows.Forms.ToolStripSeparator();
             resizeToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            buttonsToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             compactViewToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             fullScreenToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             toolsToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
@@ -1474,7 +1475,7 @@
             // 
             // viewToolStripMenuItem
             // 
-            viewToolStripMenuItem.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] { refreshToolStripMenuItem, toolStripMenuColumns, themeToolStripMenuItem, toolStripSeparator52, statusStripToolStripMenuItem, showTimeToolStripMenuItem, modStatsToolStripMenuItem, toolStripSeparator25, activeOnlyToolStripMenuItem, blockedOnlyToolStripMenuItem, toolStripSeparator53, viewLogToolStripMenuItem, logWindowToolStripMenuItem, toolStripSeparator54, blockedModsToolStripMenuItem, toolStripSeparator20, rowHighlightToolStripMenuItem, toolStripSeparator56, resizeToolStripMenuItem, compactViewToolStripMenuItem, fullScreenToolStripMenuItem });
+            viewToolStripMenuItem.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] { refreshToolStripMenuItem, toolStripMenuColumns, themeToolStripMenuItem, toolStripSeparator52, statusStripToolStripMenuItem, showTimeToolStripMenuItem, modStatsToolStripMenuItem, toolStripSeparator25, activeOnlyToolStripMenuItem, blockedOnlyToolStripMenuItem, toolStripSeparator53, viewLogToolStripMenuItem, logWindowToolStripMenuItem, toolStripSeparator54, blockedModsToolStripMenuItem, toolStripSeparator20, rowHighlightToolStripMenuItem, toolStripSeparator56, resizeToolStripMenuItem, buttonsToolStripMenuItem, compactViewToolStripMenuItem, fullScreenToolStripMenuItem });
             viewToolStripMenuItem.Name = "viewToolStripMenuItem";
             viewToolStripMenuItem.Size = new System.Drawing.Size(85, 38);
             viewToolStripMenuItem.Text = "View";
@@ -1753,6 +1754,13 @@
             resizeToolStripMenuItem.Size = new System.Drawing.Size(392, 44);
             resizeToolStripMenuItem.Text = "Resize to Contents";
             resizeToolStripMenuItem.Click += resizeToolStripMenuItem_Click;
+            // 
+            // buttonsToolStripMenuItem
+            // 
+            buttonsToolStripMenuItem.Name = "buttonsToolStripMenuItem";
+            buttonsToolStripMenuItem.Size = new System.Drawing.Size(392, 44);
+            buttonsToolStripMenuItem.Text = "Buttons";
+            buttonsToolStripMenuItem.Click += buttonsToolStripMenuItem_Click;
             // 
             // compactViewToolStripMenuItem
             // 
@@ -3408,5 +3416,6 @@
         private System.Windows.Forms.ToolStripSeparator toolStripSeparator64;
         private System.Windows.Forms.ToolStripSeparator toolStripSeparator65;
         private System.Windows.Forms.ToolStripMenuItem lOOTDebugLogToolStripMenuItem;
+        private System.Windows.Forms.ToolStripMenuItem buttonsToolStripMenuItem;
     }
 }

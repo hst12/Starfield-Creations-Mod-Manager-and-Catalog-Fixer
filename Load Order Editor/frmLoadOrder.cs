@@ -5015,6 +5015,9 @@ The game will delete your Plugins.txt file if it doesn't find any mods", "Plugin
             compactViewToolStripMenuItem.Checked = Properties.Settings.Default.CompactView;
             if (compactViewToolStripMenuItem.Checked)
                 CompactView();
+            buttonsToolStripMenuItem.Checked = Properties.Settings.Default.Buttons;
+            if (!buttonsToolStripMenuItem.Checked)
+                ToggleButtons(false);
             /*fullScreenToolStripMenuItem.Checked = Properties.Settings.Default.FullScreen;
             if (fullScreenToolStripMenuItem.Checked)
                 FullScreen();*/
@@ -7730,6 +7733,14 @@ This function is only meant to be used on mods with empty .esm files",
         {
             Tools.OpenFile(System.IO.Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData),
                 $"LOOT\\LOOTDebugLog.txt"));
+        }
+
+        private void buttonsToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            // Properties.Settings.Default.FullScreen = fullScreenToolStripMenuItem.Checked = !fullScreenToolStripMenuItem.Checked;
+            Properties.Settings.Default.Buttons = buttonsToolStripMenuItem.Checked = !buttonsToolStripMenuItem.Checked;
+            ToggleButtons(buttonsToolStripMenuItem.Checked);
+            ResizeForm();
         }
     }
 }
