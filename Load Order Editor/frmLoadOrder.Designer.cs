@@ -410,7 +410,7 @@
             dataGridView1.RowTemplate.Height = 33;
             dataGridView1.RowTemplate.Resizable = System.Windows.Forms.DataGridViewTriState.True;
             dataGridView1.SelectionMode = System.Windows.Forms.DataGridViewSelectionMode.FullRowSelect;
-            dataGridView1.Size = new System.Drawing.Size(2088, 802);
+            dataGridView1.Size = new System.Drawing.Size(1870, 802);
             dataGridView1.TabIndex = 0;
             dataGridView1.CellDoubleClick += dataGridView1_CellDoubleClick;
             dataGridView1.DataError += dataGridView1_DataError;
@@ -499,7 +499,7 @@
             TimeStamp.MinimumWidth = 10;
             TimeStamp.Name = "TimeStamp";
             TimeStamp.ReadOnly = true;
-            TimeStamp.Width = 171;
+            TimeStamp.Width = 186;
             // 
             // Achievements
             // 
@@ -527,7 +527,7 @@
             CreationsID.MinimumWidth = 10;
             CreationsID.Name = "CreationsID";
             CreationsID.ReadOnly = true;
-            CreationsID.Width = 174;
+            CreationsID.Width = 189;
             // 
             // FileSize
             // 
@@ -849,7 +849,7 @@
             menuStrip1.Location = new System.Drawing.Point(0, 0);
             menuStrip1.Name = "menuStrip1";
             menuStrip1.Padding = new System.Windows.Forms.Padding(3, 1, 0, 1);
-            menuStrip1.Size = new System.Drawing.Size(2092, 40);
+            menuStrip1.Size = new System.Drawing.Size(1874, 40);
             menuStrip1.TabIndex = 7;
             menuStrip1.Text = "menuStrip1";
             // 

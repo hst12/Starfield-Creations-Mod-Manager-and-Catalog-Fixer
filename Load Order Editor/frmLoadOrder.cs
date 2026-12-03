@@ -34,6 +34,7 @@ namespace hstCMM
     public partial class frmLoadOrder : Form
     {
         public const byte Steam = 0, MS = 1, Custom = 2, SFSE = 3;
+        private const int dropDownWidth= 200;
         public static ActivityLog activityLog;
         public static string GamePath, GameName;
         public static bool NoWarn, log;
@@ -1089,6 +1090,7 @@ namespace hstCMM
             props.RowHighlight = NewSetting;
             props.StatusStrip = NewSetting;
             props.Resize = NewSetting;
+            props.Buttons = NewSetting;
 
             SaveSettings();
             SetUpMenus();
@@ -1945,6 +1947,8 @@ namespace hstCMM
                 CompactView();
             }
 
+            ToggleButtons(true);
+
             /*if (!Properties.Settings.Default.ModStats)
                 ToggleModStats();
             RefreshDataGrid();*/
@@ -1961,7 +1965,9 @@ namespace hstCMM
                 return;
             try
             {
-                BlockedCheck();
+                if (!BlockedCheck())
+                    return;
+                    
                 foreach (var row in dataGridView1.SelectedRows)
                 {
                     DataGridViewRow currentRow = (DataGridViewRow)row;
@@ -5018,6 +5024,7 @@ The game will delete your Plugins.txt file if it doesn't find any mods", "Plugin
             buttonsToolStripMenuItem.Checked = Properties.Settings.Default.Buttons;
             if (!buttonsToolStripMenuItem.Checked)
                 ToggleButtons(false);
+;
             /*fullScreenToolStripMenuItem.Checked = Properties.Settings.Default.FullScreen;
             if (fullScreenToolStripMenuItem.Checked)
                 FullScreen();*/
@@ -7293,6 +7300,9 @@ This function is only meant to be used on mods with empty .esm files",
             {
                 sbar("Mod is blocked");
                 MessageBox.Show("Blocked Mod - Unblock the mod to enable it", "This mod is blocked.", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                dataGridView1.CancelEdit();
+                dataGridView1.CurrentRow.Cells["ModEnabled"].Value = false;
+                dataGridView1.RefreshEdit();
                 return false;
             }
             else
@@ -7579,8 +7589,8 @@ This function is only meant to be used on mods with empty .esm files",
                 }
             }
             senderComboBox.DropDownWidth = width;
-            if (compactViewToolStripMenuItem.Checked)
-                senderComboBox.Width = 300; // Adjust the combox width as well.
+            if (compactViewToolStripMenuItem.Checked || !buttonsToolStripMenuItem.Checked)
+                senderComboBox.Width = dropDownWidth; // Adjust the combox width as well.
             else
                 senderComboBox.Width = width;
         }
@@ -7608,6 +7618,7 @@ This function is only meant to be used on mods with empty .esm files",
             btnTop.Visible = OnOffState;
             btnBottom.Visible = OnOffState;
             btnToggleMod.Visible = OnOffState;
+            buttonsToolStripMenuItem.Checked = OnOffState;
         }
 
         private void CompactColumns()
@@ -7643,6 +7654,7 @@ This function is only meant to be used on mods with empty .esm files",
                 SetColumnVisibility(false, menuItem, dataGridView1.Columns[columnName]);
                 Properties.Settings.Default[columnName] = false;
             }
+
         }
 
         private void CompactView()
@@ -7662,7 +7674,7 @@ This function is only meant to be used on mods with empty .esm files",
             {
                 CompactColumns();
                 ToggleButtons(false);
-                cmbProfile.Width = 200;
+                cmbProfile.DropDownWidth = dropDownWidth;
                 if (timer2.Enabled)
                     ToggleTime();
                 RefreshDataGrid();
