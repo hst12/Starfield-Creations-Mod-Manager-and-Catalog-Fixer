@@ -34,9 +34,9 @@
             btnSelectAll = new System.Windows.Forms.Button();
             btnSelectNone = new System.Windows.Forms.Button();
             btnOpenFolder = new System.Windows.Forms.Button();
+            btnDelete = new System.Windows.Forms.Button();
             btnOk = new System.Windows.Forms.Button();
             btnCancel = new System.Windows.Forms.Button();
-            btnDelete = new System.Windows.Forms.Button();
             tableLayoutPanel1.SuspendLayout();
             flowLayoutPanel1.SuspendLayout();
             SuspendLayout();
@@ -113,6 +113,17 @@
             btnOpenFolder.UseVisualStyleBackColor = true;
             btnOpenFolder.Click += btnOpenFolder_Click;
             // 
+            // btnDelete
+            // 
+            btnDelete.AutoSize = true;
+            btnDelete.Location = new System.Drawing.Point(490, 3);
+            btnDelete.Name = "btnDelete";
+            btnDelete.Size = new System.Drawing.Size(150, 46);
+            btnDelete.TabIndex = 6;
+            btnDelete.Text = "Delete";
+            btnDelete.UseVisualStyleBackColor = true;
+            btnDelete.Click += btnDelete_Click;
+            // 
             // btnOk
             // 
             btnOk.AutoSize = true;
@@ -134,16 +145,6 @@
             btnCancel.Text = "Cancel";
             btnCancel.UseVisualStyleBackColor = true;
             btnCancel.Click += btnCancel_Click;
-            // 
-            // btnDelete
-            // 
-            btnDelete.Location = new System.Drawing.Point(490, 3);
-            btnDelete.Name = "btnDelete";
-            btnDelete.Size = new System.Drawing.Size(150, 46);
-            btnDelete.TabIndex = 6;
-            btnDelete.Text = "Delete";
-            btnDelete.UseVisualStyleBackColor = true;
-            btnDelete.Click += btnDelete_Click;
             // 
             // frmSFSEPlugins
             // 

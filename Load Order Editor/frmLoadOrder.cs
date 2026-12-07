@@ -2895,6 +2895,7 @@ namespace hstCMM
                 {
                     tempstr = System.IO.Path.Combine(GamePath, "Data", "SFSE");
                     tools.CopyDirectory(dir, tempstr);
+                    activityLog.WriteLog($"Copied {dir} to {System.IO.Path.Combine(GamePath, "Data", System.IO.Path.GetFileName(tempstr))}");
                     filesInstalled++;
                 }
             }
