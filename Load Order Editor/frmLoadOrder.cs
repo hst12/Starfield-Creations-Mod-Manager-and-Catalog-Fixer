@@ -1135,11 +1135,11 @@ namespace hstCMM
                         toDelete.Add(System.IO.Path.Combine(GamePath, "Data", archive) + ".bsa");
                     }
 
-                    if (archive.EndsWith("_xbox", StringComparison.OrdinalIgnoreCase) ||
+                    /*if (archive.EndsWith("_xbox", StringComparison.OrdinalIgnoreCase) ||
                         archive.EndsWith("_ps", StringComparison.OrdinalIgnoreCase))
                     {
                         toDelete.Add(System.IO.Path.Combine(GamePath, "Data", archive) + ".ba2");
-                    }
+                    }*/
                 }
 
                 if (toDelete.Count > 0)
