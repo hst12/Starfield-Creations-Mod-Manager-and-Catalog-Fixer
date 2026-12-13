@@ -155,9 +155,9 @@ namespace hstCMM.Load_Order_Editor
                             {
                                 tools.DeleteFileToBin(plugin);
                             }
-                            catch(Exception ex)
+                            catch (Exception ex)
                             {
-                                MessageBox.Show($"Unable to delete {plugin}.",ex.Message);
+                                MessageBox.Show($"Unable to delete {plugin}.", ex.Message);
                             }
                         }
                     }
@@ -165,6 +165,19 @@ namespace hstCMM.Load_Order_Editor
             }
 
             ReadPlugins();
+        }
+
+        private void btnEditINI_Click(object sender, EventArgs e)
+        {
+            if (chkSFSEPlugins.Items.Count == 0)
+                return;
+
+            string SFSEPluginPath = Path.Combine(GamePath, @"Data\SFSE\Plugins");
+            foreach (var item in chkSFSEPlugins.SelectedItems)
+            {
+
+                Tools.OpenFile(Path.Combine(SFSEPluginPath,item.ToString()+".INI"));
+            }
         }
     }
 }
