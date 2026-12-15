@@ -34,7 +34,7 @@ namespace hstCMM
     public partial class frmLoadOrder : Form
     {
         public const byte Steam = 0, MS = 1, Custom = 2, SFSE = 3;
-        private const int dropDownWidth= 200;
+        private const int dropDownWidth = 200;
         public static ActivityLog activityLog;
         public static string GamePath, GameName;
         public static bool NoWarn, log;
@@ -1967,7 +1967,7 @@ namespace hstCMM
             {
                 if (!BlockedCheck())
                     return;
-                    
+
                 foreach (var row in dataGridView1.SelectedRows)
                 {
                     DataGridViewRow currentRow = (DataGridViewRow)row;
@@ -5025,7 +5025,7 @@ The game will delete your Plugins.txt file if it doesn't find any mods", "Plugin
             buttonsToolStripMenuItem.Checked = Properties.Settings.Default.Buttons;
             if (!buttonsToolStripMenuItem.Checked)
                 ToggleButtons(false);
-;
+            ;
             /*fullScreenToolStripMenuItem.Checked = Properties.Settings.Default.FullScreen;
             if (fullScreenToolStripMenuItem.Checked)
                 FullScreen();*/
@@ -7754,6 +7754,17 @@ This function is only meant to be used on mods with empty .esm files",
             Properties.Settings.Default.Buttons = buttonsToolStripMenuItem.Checked = !buttonsToolStripMenuItem.Checked;
             ToggleButtons(buttonsToolStripMenuItem.Checked);
             ResizeForm();
+        }
+
+        private void sFSELogsToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            tempstr = System.IO.Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.MyDocuments), "My Games", GameName, "SFSE\\Logs");
+            if (!Directory.Exists(tempstr))
+            {
+                MessageBox.Show("SFSE logs directory not found.", "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                return;
+            }
+            Tools.OpenDirectory(tempstr);
         }
     }
 }
