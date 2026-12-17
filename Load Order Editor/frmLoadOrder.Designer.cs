@@ -222,6 +222,7 @@
             toolStripSeparator56 = new System.Windows.Forms.ToolStripSeparator();
             resizeToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             buttonsToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            showToolbarToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             compactViewToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             fullScreenToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             toolsToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
@@ -376,6 +377,18 @@
             btnCancel = new System.Windows.Forms.Button();
             btnQuit = new System.Windows.Forms.Button();
             rtbLog = new System.Windows.Forms.RichTextBox();
+            toolStrip1 = new System.Windows.Forms.ToolStrip();
+            InstallToolStripButton = new System.Windows.Forms.ToolStripButton();
+            openToolStripButton = new System.Windows.Forms.ToolStripButton();
+            saveToolStripButton = new System.Windows.Forms.ToolStripButton();
+            ScreenShotToolStripButton = new System.Windows.Forms.ToolStripButton();
+            toolStripSeparator66 = new System.Windows.Forms.ToolStripSeparator();
+            cutToolStripButton = new System.Windows.Forms.ToolStripButton();
+            copyToolStripButton = new System.Windows.Forms.ToolStripButton();
+            pasteToolStripButton = new System.Windows.Forms.ToolStripButton();
+            toolStripSeparator67 = new System.Windows.Forms.ToolStripSeparator();
+            helpToolStripButton = new System.Windows.Forms.ToolStripButton();
+            toolStripRun = new System.Windows.Forms.ToolStripButton();
             saveFileDialog1 = new System.Windows.Forms.SaveFileDialog();
             toolTip1 = new System.Windows.Forms.ToolTip(components);
             openFileDialog1 = new System.Windows.Forms.OpenFileDialog();
@@ -384,12 +397,14 @@
             progressBar1 = new System.Windows.Forms.ProgressBar();
             contextMenuLogRow = new System.Windows.Forms.ContextMenuStrip(components);
             toolStripClearLogRow = new System.Windows.Forms.ToolStripMenuItem();
+            toolStripSeparator68 = new System.Windows.Forms.ToolStripSeparator();
             ((System.ComponentModel.ISupportInitialize)dataGridView1).BeginInit();
             contextMenuDatagrid.SuspendLayout();
             statusStrip1.SuspendLayout();
             tableLayoutPanel1.SuspendLayout();
             menuStrip1.SuspendLayout();
             flowLayoutPanel1.SuspendLayout();
+            toolStrip1.SuspendLayout();
             contextMenuLogRow.SuspendLayout();
             SuspendLayout();
             // 
@@ -404,14 +419,14 @@
             dataGridView1.Columns.AddRange(new System.Windows.Forms.DataGridViewColumn[] { Index, ModEnabled, PluginName, Description, Group, Version, AuthorVersion, TimeStamp, Achievements, Files, CreationsID, FileSize, URL, Blocked, LastModified });
             dataGridView1.ContextMenuStrip = contextMenuDatagrid;
             dataGridView1.Dock = System.Windows.Forms.DockStyle.Fill;
-            dataGridView1.Location = new System.Drawing.Point(2, 42);
+            dataGridView1.Location = new System.Drawing.Point(2, 82);
             dataGridView1.Margin = new System.Windows.Forms.Padding(2);
             dataGridView1.Name = "dataGridView1";
             dataGridView1.RowHeadersWidth = 82;
             dataGridView1.RowTemplate.Height = 33;
             dataGridView1.RowTemplate.Resizable = System.Windows.Forms.DataGridViewTriState.True;
             dataGridView1.SelectionMode = System.Windows.Forms.DataGridViewSelectionMode.FullRowSelect;
-            dataGridView1.Size = new System.Drawing.Size(1870, 802);
+            dataGridView1.Size = new System.Drawing.Size(1870, 961);
             dataGridView1.TabIndex = 0;
             dataGridView1.CellDoubleClick += dataGridView1_CellDoubleClick;
             dataGridView1.DataError += dataGridView1_DataError;
@@ -784,7 +799,7 @@
             // 
             statusStrip1.ImageScalingSize = new System.Drawing.Size(32, 32);
             statusStrip1.Items.AddRange(new System.Windows.Forms.ToolStripItem[] { toolStripStatusStats, toolStripStatus2, toolStripStatus3, toolStripStatus4, toolStripStatusTime });
-            statusStrip1.Location = new System.Drawing.Point(0, 907);
+            statusStrip1.Location = new System.Drawing.Point(0, 1167);
             statusStrip1.Name = "statusStrip1";
             statusStrip1.Padding = new System.Windows.Forms.Padding(0, 0, 8, 0);
             statusStrip1.Size = new System.Drawing.Size(1874, 22);
@@ -827,30 +842,32 @@
             tableLayoutPanel1.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
             tableLayoutPanel1.ColumnCount = 1;
             tableLayoutPanel1.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle());
-            tableLayoutPanel1.Controls.Add(menuStrip1, 0, 0);
-            tableLayoutPanel1.Controls.Add(dataGridView1, 0, 1);
-            tableLayoutPanel1.Controls.Add(flowLayoutPanel1, 0, 3);
-            tableLayoutPanel1.Controls.Add(rtbLog, 0, 2);
+            tableLayoutPanel1.Controls.Add(menuStrip1, 0, 1);
+            tableLayoutPanel1.Controls.Add(dataGridView1, 0, 2);
+            tableLayoutPanel1.Controls.Add(flowLayoutPanel1, 0, 4);
+            tableLayoutPanel1.Controls.Add(rtbLog, 0, 3);
+            tableLayoutPanel1.Controls.Add(toolStrip1, 0, 0);
             tableLayoutPanel1.Dock = System.Windows.Forms.DockStyle.Fill;
             tableLayoutPanel1.Location = new System.Drawing.Point(0, 0);
             tableLayoutPanel1.Margin = new System.Windows.Forms.Padding(2);
             tableLayoutPanel1.Name = "tableLayoutPanel1";
-            tableLayoutPanel1.RowCount = 4;
+            tableLayoutPanel1.RowCount = 5;
+            tableLayoutPanel1.RowStyles.Add(new System.Windows.Forms.RowStyle());
             tableLayoutPanel1.RowStyles.Add(new System.Windows.Forms.RowStyle());
             tableLayoutPanel1.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 100F));
             tableLayoutPanel1.RowStyles.Add(new System.Windows.Forms.RowStyle());
             tableLayoutPanel1.RowStyles.Add(new System.Windows.Forms.RowStyle());
-            tableLayoutPanel1.Size = new System.Drawing.Size(1874, 907);
+            tableLayoutPanel1.Size = new System.Drawing.Size(1874, 1167);
             tableLayoutPanel1.TabIndex = 7;
             // 
             // menuStrip1
             // 
             menuStrip1.ImageScalingSize = new System.Drawing.Size(32, 32);
             menuStrip1.Items.AddRange(new System.Windows.Forms.ToolStripItem[] { fileToolStripMenuItem, editToolStripMenuItem, viewToolStripMenuItem, toolsToolStripMenuItem, toolStripMenuGame, toolStripMenuMods, toolStripMenuLinks, helpToolStripMenuItem, testToolStripMenuItem });
-            menuStrip1.Location = new System.Drawing.Point(0, 0);
+            menuStrip1.Location = new System.Drawing.Point(0, 42);
             menuStrip1.Name = "menuStrip1";
             menuStrip1.Padding = new System.Windows.Forms.Padding(3, 1, 0, 1);
-            menuStrip1.Size = new System.Drawing.Size(1874, 40);
+            menuStrip1.Size = new System.Drawing.Size(1874, 38);
             menuStrip1.TabIndex = 7;
             menuStrip1.Text = "menuStrip1";
             // 
@@ -858,7 +875,7 @@
             // 
             fileToolStripMenuItem.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] { openToolStripMenuItem, saveToolStripMenuItem, saveAsToolStripMenuItem, profileManagementToolStripMenuItem, toolStripSeparator, updateAllProfilesToolStripMenuItem, toolStripSeparator43, exploreToolStripMenuItem, toolStripSeparator2, toolStripMenuEditFiles, toolStripSeparator3, exportToolStripMenuItem, toolStripSeparator17, convertLooseFilesModToolStripMenuItem, toolStripSeparator19, createEmptyESMToolStripMenuItem, resetDeleteFilesToolStripMenuItem, toolStripSeparator46, backupToolStripMenuItem, restoreToolStripMenuItem, toolStripSeparator1, exitToolStripMenuItem });
             fileToolStripMenuItem.Name = "fileToolStripMenuItem";
-            fileToolStripMenuItem.Size = new System.Drawing.Size(71, 38);
+            fileToolStripMenuItem.Size = new System.Drawing.Size(71, 36);
             fileToolStripMenuItem.Text = "&File";
             // 
             // openToolStripMenuItem
@@ -924,108 +941,108 @@
             // toolStripMenuExploreData
             // 
             toolStripMenuExploreData.Name = "toolStripMenuExploreData";
-            toolStripMenuExploreData.Size = new System.Drawing.Size(359, 44);
+            toolStripMenuExploreData.Size = new System.Drawing.Size(338, 44);
             toolStripMenuExploreData.Text = "Game Data";
             toolStripMenuExploreData.Click += toolStripMenuExploreData_Click;
             // 
             // gameDirectoryToolStripMenuItem
             // 
             gameDirectoryToolStripMenuItem.Name = "gameDirectoryToolStripMenuItem";
-            gameDirectoryToolStripMenuItem.Size = new System.Drawing.Size(359, 44);
+            gameDirectoryToolStripMenuItem.Size = new System.Drawing.Size(338, 44);
             gameDirectoryToolStripMenuItem.Text = "Game Directory";
             gameDirectoryToolStripMenuItem.Click += gameDirectoryToolStripMenuItem_Click;
             // 
             // toolStripMenuExploreGameDocs
             // 
             toolStripMenuExploreGameDocs.Name = "toolStripMenuExploreGameDocs";
-            toolStripMenuExploreGameDocs.Size = new System.Drawing.Size(359, 44);
+            toolStripMenuExploreGameDocs.Size = new System.Drawing.Size(338, 44);
             toolStripMenuExploreGameDocs.Text = "Game Documents";
             toolStripMenuExploreGameDocs.Click += toolStripMenuExploreGameDocs_Click;
             // 
             // toolStripMenuExploreAppData
             // 
             toolStripMenuExploreAppData.Name = "toolStripMenuExploreAppData";
-            toolStripMenuExploreAppData.Size = new System.Drawing.Size(359, 44);
+            toolStripMenuExploreAppData.Size = new System.Drawing.Size(338, 44);
             toolStripMenuExploreAppData.Text = "Game AppData";
             toolStripMenuExploreAppData.Click += toolStripMenuExploreAppData_Click;
             // 
             // savedGameToolStripMenuItem
             // 
             savedGameToolStripMenuItem.Name = "savedGameToolStripMenuItem";
-            savedGameToolStripMenuItem.Size = new System.Drawing.Size(359, 44);
+            savedGameToolStripMenuItem.Size = new System.Drawing.Size(338, 44);
             savedGameToolStripMenuItem.Text = "Saved Games";
             savedGameToolStripMenuItem.Click += savedGameToolStripMenuItem_Click;
             // 
             // screenshotsToolStripMenuItem
             // 
             screenshotsToolStripMenuItem.Name = "screenshotsToolStripMenuItem";
-            screenshotsToolStripMenuItem.Size = new System.Drawing.Size(359, 44);
+            screenshotsToolStripMenuItem.Size = new System.Drawing.Size(338, 44);
             screenshotsToolStripMenuItem.Text = "Screenshots";
             screenshotsToolStripMenuItem.Click += screenshotsToolStripMenuItem_Click;
             // 
             // scriptLogsToolStripMenuItem
             // 
             scriptLogsToolStripMenuItem.Name = "scriptLogsToolStripMenuItem";
-            scriptLogsToolStripMenuItem.Size = new System.Drawing.Size(359, 44);
+            scriptLogsToolStripMenuItem.Size = new System.Drawing.Size(338, 44);
             scriptLogsToolStripMenuItem.Text = "Script Logs";
             scriptLogsToolStripMenuItem.Click += scriptLogsToolStripMenuItem_Click;
             // 
             // toolStripSeparator64
             // 
             toolStripSeparator64.Name = "toolStripSeparator64";
-            toolStripSeparator64.Size = new System.Drawing.Size(356, 6);
+            toolStripSeparator64.Size = new System.Drawing.Size(335, 6);
             // 
             // downloadsToolStripMenuItem
             // 
             downloadsToolStripMenuItem.Name = "downloadsToolStripMenuItem";
-            downloadsToolStripMenuItem.Size = new System.Drawing.Size(359, 44);
+            downloadsToolStripMenuItem.Size = new System.Drawing.Size(338, 44);
             downloadsToolStripMenuItem.Text = "Downloads";
             downloadsToolStripMenuItem.Click += downloadsToolStripMenuItem_Click;
             // 
             // modBackupsToolStripMenuItem
             // 
             modBackupsToolStripMenuItem.Name = "modBackupsToolStripMenuItem";
-            modBackupsToolStripMenuItem.Size = new System.Drawing.Size(359, 44);
+            modBackupsToolStripMenuItem.Size = new System.Drawing.Size(338, 44);
             modBackupsToolStripMenuItem.Text = "Mod Backups";
             modBackupsToolStripMenuItem.Click += modBackupsToolStripMenuItem_Click;
             // 
             // sFSEPluginsToolStripMenuItem
             // 
             sFSEPluginsToolStripMenuItem.Name = "sFSEPluginsToolStripMenuItem";
-            sFSEPluginsToolStripMenuItem.Size = new System.Drawing.Size(359, 44);
+            sFSEPluginsToolStripMenuItem.Size = new System.Drawing.Size(338, 44);
             sFSEPluginsToolStripMenuItem.Text = "SFSE Plugins";
             sFSEPluginsToolStripMenuItem.Click += sFSEPluginsToolStripMenuItem_Click;
             // 
             // sFSELogsToolStripMenuItem
             // 
             sFSELogsToolStripMenuItem.Name = "sFSELogsToolStripMenuItem";
-            sFSELogsToolStripMenuItem.Size = new System.Drawing.Size(359, 44);
+            sFSELogsToolStripMenuItem.Size = new System.Drawing.Size(338, 44);
             sFSELogsToolStripMenuItem.Text = "SFSE Logs";
             sFSELogsToolStripMenuItem.Click += sFSELogsToolStripMenuItem_Click;
             // 
             // toolStripSeparator65
             // 
             toolStripSeparator65.Name = "toolStripSeparator65";
-            toolStripSeparator65.Size = new System.Drawing.Size(356, 6);
+            toolStripSeparator65.Size = new System.Drawing.Size(335, 6);
             // 
             // profileToolStripMenuItem
             // 
             profileToolStripMenuItem.Name = "profileToolStripMenuItem";
-            profileToolStripMenuItem.Size = new System.Drawing.Size(359, 44);
+            profileToolStripMenuItem.Size = new System.Drawing.Size(338, 44);
             profileToolStripMenuItem.Text = "Profiles";
             profileToolStripMenuItem.Click += profileToolStripMenuItem_Click;
             // 
             // appAppDataToolStripMenuItem
             // 
             appAppDataToolStripMenuItem.Name = "appAppDataToolStripMenuItem";
-            appAppDataToolStripMenuItem.Size = new System.Drawing.Size(359, 44);
+            appAppDataToolStripMenuItem.Size = new System.Drawing.Size(338, 44);
             appAppDataToolStripMenuItem.Text = "App AppData";
             appAppDataToolStripMenuItem.Click += appAppDataToolStripMenuItem_Click;
             // 
             // toolStripMenuExploreCommon
             // 
             toolStripMenuExploreCommon.Name = "toolStripMenuExploreCommon";
-            toolStripMenuExploreCommon.Size = new System.Drawing.Size(359, 44);
+            toolStripMenuExploreCommon.Size = new System.Drawing.Size(338, 44);
             toolStripMenuExploreCommon.Text = "App Common";
             toolStripMenuExploreCommon.Click += toolStripMenuExploreCommon_Click;
             // 
@@ -1446,7 +1463,7 @@
             // 
             editToolStripMenuItem.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] { toolStripMenuDeleteLine, undoRowMoveToolStripMenuItem, copyModFilenameToolStripMenuItem, findToolStripMenuItem });
             editToolStripMenuItem.Name = "editToolStripMenuItem";
-            editToolStripMenuItem.Size = new System.Drawing.Size(74, 38);
+            editToolStripMenuItem.Size = new System.Drawing.Size(74, 36);
             editToolStripMenuItem.Text = "&Edit";
             // 
             // toolStripMenuDeleteLine
@@ -1483,9 +1500,9 @@
             // 
             // viewToolStripMenuItem
             // 
-            viewToolStripMenuItem.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] { refreshToolStripMenuItem, toolStripMenuColumns, themeToolStripMenuItem, toolStripSeparator52, statusStripToolStripMenuItem, showTimeToolStripMenuItem, modStatsToolStripMenuItem, toolStripSeparator25, activeOnlyToolStripMenuItem, blockedOnlyToolStripMenuItem, toolStripSeparator53, viewLogToolStripMenuItem, logWindowToolStripMenuItem, toolStripSeparator54, blockedModsToolStripMenuItem, toolStripSeparator20, rowHighlightToolStripMenuItem, toolStripSeparator56, resizeToolStripMenuItem, buttonsToolStripMenuItem, compactViewToolStripMenuItem, fullScreenToolStripMenuItem });
+            viewToolStripMenuItem.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] { refreshToolStripMenuItem, toolStripMenuColumns, themeToolStripMenuItem, toolStripSeparator52, statusStripToolStripMenuItem, showTimeToolStripMenuItem, modStatsToolStripMenuItem, toolStripSeparator25, activeOnlyToolStripMenuItem, blockedOnlyToolStripMenuItem, toolStripSeparator53, viewLogToolStripMenuItem, logWindowToolStripMenuItem, toolStripSeparator54, blockedModsToolStripMenuItem, toolStripSeparator20, rowHighlightToolStripMenuItem, toolStripSeparator56, resizeToolStripMenuItem, buttonsToolStripMenuItem, showToolbarToolStripMenuItem, compactViewToolStripMenuItem, fullScreenToolStripMenuItem });
             viewToolStripMenuItem.Name = "viewToolStripMenuItem";
-            viewToolStripMenuItem.Size = new System.Drawing.Size(85, 38);
+            viewToolStripMenuItem.Size = new System.Drawing.Size(85, 36);
             viewToolStripMenuItem.Text = "View";
             // 
             // refreshToolStripMenuItem
@@ -1770,6 +1787,13 @@
             buttonsToolStripMenuItem.Text = "Buttons";
             buttonsToolStripMenuItem.Click += buttonsToolStripMenuItem_Click;
             // 
+            // showToolbarToolStripMenuItem
+            // 
+            showToolbarToolStripMenuItem.Name = "showToolbarToolStripMenuItem";
+            showToolbarToolStripMenuItem.Size = new System.Drawing.Size(392, 44);
+            showToolbarToolStripMenuItem.Text = "Toolbar";
+            showToolbarToolStripMenuItem.Click += showToolbarToolStripMenuItem_Click;
+            // 
             // compactViewToolStripMenuItem
             // 
             compactViewToolStripMenuItem.Name = "compactViewToolStripMenuItem";
@@ -1790,7 +1814,7 @@
             // 
             toolsToolStripMenuItem.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] { toolStripMenuCatalog, toolStripSeparator21, toolStripMenuProfilesOn, compareProfilesToolStripMenuItem, toolStripSeparator23, toolStripMenuAutoDelccc, autoResetToolStripMenuItem, toolStripSeparator22, autoUpdateModsToolStripMenuItem, activateNewModsToolStripMenuItem, toolStripMenuLOOTToggle, autoSortToolStripMenuItem, toolStripSeparator27, enableAllToolStripMenuItem, disableAllToolStripMenuItem, toolStripSeparator5, logToolStripMenuItem, toolStripSeparator40, disableAllWarningToolStripMenuItem, toolStripSeparator14, loadScreenToolStripMenuItem, toolStripSeparator13, workaroundsToolStripMenuItem, toolStripSeparator44, advancedToolStripMenuItem, toolStripSeparator55, OptionsToolStripMenuItem });
             toolsToolStripMenuItem.Name = "toolsToolStripMenuItem";
-            toolsToolStripMenuItem.Size = new System.Drawing.Size(89, 38);
+            toolsToolStripMenuItem.Size = new System.Drawing.Size(89, 36);
             toolsToolStripMenuItem.Text = "&Tools";
             // 
             // toolStripMenuCatalog
@@ -2117,7 +2141,7 @@
             // 
             toolStripMenuGame.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] { toolStripMenuRun, toolStripSeparator16, toolStripMenuSteam, toolStripMenuMS, gameVersionSFSEToolStripMenuItem, toolStripSeparator24, toolStripMenuCustom, toolStripSeparator47, gameSelectToolStripMenuItem, toolStripMenuGameLaunchOptions, toolStripSeparator50, detectToolStripMenuItem });
             toolStripMenuGame.Name = "toolStripMenuGame";
-            toolStripMenuGame.Size = new System.Drawing.Size(96, 38);
+            toolStripMenuGame.Size = new System.Drawing.Size(96, 36);
             toolStripMenuGame.Text = "Game";
             // 
             // toolStripMenuRun
@@ -2214,7 +2238,7 @@
             // 
             toolStripMenuMods.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] { toolStripMenuEnableAll, toolStripMenuDisableAll, enableAchievementSafeOnlyToolStripMenuItem, enableAllCreationsModsOnlyToolStripMenuItem, disableAllCreationsModsToolStripMenuItem, toolStripSeparator6, toolStripMenuDelete, toolStripSeparator8, toolStripMenuAutoClean, toolStripMenuScanMods, toolStripMenuCleanup, removeDuplicatesToolStripMenuItem, updateAndSortToolStripMenuItem, toolStripSeparator7, toolStripMenuInstall, toolStripMenuUninstall, toolStripSeparator9, toolStripMenuLoot, toolStripMenuLootSort, lOOTDebugLogToolStripMenuItem, toolStripSeparator15, creationKitToolStripMenuItem, vortexToolStripMenuItem, mO2ToolStripMenuItem, xEditToolStripMenuItem, starUIConfiguratorToolStripMenuItem, toolStripSeparator26, openAllActiveModWebPagesToolStripMenuItem, toolStripSeparator29, looseFilesDisabledToolStripMenuItem, toolStripSeparator28, sFSEPluginsEnableDisableToolStripMenuItem, toolStripSeparator61, creationsUpdateToolStripMenuItem });
             toolStripMenuMods.Name = "toolStripMenuMods";
-            toolStripMenuMods.Size = new System.Drawing.Size(94, 38);
+            toolStripMenuMods.Size = new System.Drawing.Size(94, 36);
             toolStripMenuMods.Text = "Mods";
             // 
             // toolStripMenuEnableAll
@@ -2451,7 +2475,7 @@
             // 
             toolStripMenuLinks.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] { toolStripMenuCreations, toolStripMenuNexus, nexusTrackingToolStripMenuItem, toolStripMenuBGSStarfield, toolStripMenuBGSX, steamDBToolStripMenuItem, toolStripSeparator45, iNaraToolStripMenuItem, toolStripSeparator62, webPageToolStripMenuItem, toolStripMenuGitHub });
             toolStripMenuLinks.Name = "toolStripMenuLinks";
-            toolStripMenuLinks.Size = new System.Drawing.Size(87, 38);
+            toolStripMenuLinks.Size = new System.Drawing.Size(87, 36);
             toolStripMenuLinks.Text = "Links";
             // 
             // toolStripMenuCreations
@@ -2531,7 +2555,7 @@
             // 
             helpToolStripMenuItem.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] { toolStripMenuShortcuts, keymapToolStripMenuItem, documentationToolStripMenuItem, toolStripSeparator60, githubLatestReleaseToolStripMenuItem, githubAllReleasesToolStripMenuItem, toolStripSeparator59, aboutToolStripMenuItem });
             helpToolStripMenuItem.Name = "helpToolStripMenuItem";
-            helpToolStripMenuItem.Size = new System.Drawing.Size(84, 38);
+            helpToolStripMenuItem.Size = new System.Drawing.Size(84, 36);
             helpToolStripMenuItem.Text = "&Help";
             // 
             // toolStripMenuShortcuts
@@ -2593,7 +2617,7 @@
             // 
             testToolStripMenuItem.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] { generateBGSArchivestxtToolStripMenuItem, generateExcludeFileToolStripMenuItem, generateBothExcludeFilesToolStripMenuItem, toolStripSeparator63, generateTestPluginstxtToolStripMenuItem, toolStripSeparator51, testToolStripMenuItem1 });
             testToolStripMenuItem.Name = "testToolStripMenuItem";
-            testToolStripMenuItem.Size = new System.Drawing.Size(76, 38);
+            testToolStripMenuItem.Size = new System.Drawing.Size(76, 36);
             testToolStripMenuItem.Text = "Dev";
             testToolStripMenuItem.Visible = false;
             // 
@@ -2668,7 +2692,7 @@
             flowLayoutPanel1.Controls.Add(btnCancel);
             flowLayoutPanel1.Controls.Add(btnQuit);
             flowLayoutPanel1.Dock = System.Windows.Forms.DockStyle.Left;
-            flowLayoutPanel1.Location = new System.Drawing.Point(3, 856);
+            flowLayoutPanel1.Location = new System.Drawing.Point(3, 1116);
             flowLayoutPanel1.Name = "flowLayoutPanel1";
             flowLayoutPanel1.Size = new System.Drawing.Size(1668, 48);
             flowLayoutPanel1.TabIndex = 8;
@@ -2992,14 +3016,123 @@
             // 
             // rtbLog
             // 
-            rtbLog.Dock = System.Windows.Forms.DockStyle.Left;
-            rtbLog.Location = new System.Drawing.Point(3, 849);
+            rtbLog.Location = new System.Drawing.Point(3, 1048);
             rtbLog.Name = "rtbLog";
-            rtbLog.Size = new System.Drawing.Size(0, 1);
+            rtbLog.Size = new System.Drawing.Size(146, 62);
             rtbLog.TabIndex = 9;
             rtbLog.Text = "";
             rtbLog.Visible = false;
             rtbLog.MouseDown += rtbLog_MouseDown;
+            // 
+            // toolStrip1
+            // 
+            toolStrip1.Dock = System.Windows.Forms.DockStyle.Fill;
+            toolStrip1.ImageScalingSize = new System.Drawing.Size(32, 32);
+            toolStrip1.Items.AddRange(new System.Windows.Forms.ToolStripItem[] { InstallToolStripButton, openToolStripButton, saveToolStripButton, ScreenShotToolStripButton, toolStripSeparator66, cutToolStripButton, copyToolStripButton, pasteToolStripButton, toolStripSeparator67, helpToolStripButton, toolStripSeparator68, toolStripRun });
+            toolStrip1.Location = new System.Drawing.Point(0, 0);
+            toolStrip1.Name = "toolStrip1";
+            toolStrip1.Size = new System.Drawing.Size(1874, 42);
+            toolStrip1.TabIndex = 10;
+            toolStrip1.Text = "toolStrip1";
+            // 
+            // InstallToolStripButton
+            // 
+            InstallToolStripButton.DisplayStyle = System.Windows.Forms.ToolStripItemDisplayStyle.Image;
+            InstallToolStripButton.Image = Properties.Resources.Install;
+            InstallToolStripButton.ImageTransparentColor = System.Drawing.Color.Magenta;
+            InstallToolStripButton.Name = "InstallToolStripButton";
+            InstallToolStripButton.Size = new System.Drawing.Size(46, 36);
+            InstallToolStripButton.Text = "&Install";
+            InstallToolStripButton.Click += newToolStripButton_Click;
+            // 
+            // openToolStripButton
+            // 
+            openToolStripButton.DisplayStyle = System.Windows.Forms.ToolStripItemDisplayStyle.Image;
+            openToolStripButton.Image = (System.Drawing.Image)resources.GetObject("openToolStripButton.Image");
+            openToolStripButton.ImageTransparentColor = System.Drawing.Color.Magenta;
+            openToolStripButton.Name = "openToolStripButton";
+            openToolStripButton.Size = new System.Drawing.Size(46, 36);
+            openToolStripButton.Text = "Data Directory";
+            openToolStripButton.Click += openToolStripButton_Click;
+            // 
+            // saveToolStripButton
+            // 
+            saveToolStripButton.DisplayStyle = System.Windows.Forms.ToolStripItemDisplayStyle.Image;
+            saveToolStripButton.Image = (System.Drawing.Image)resources.GetObject("saveToolStripButton.Image");
+            saveToolStripButton.ImageTransparentColor = System.Drawing.Color.Magenta;
+            saveToolStripButton.Name = "saveToolStripButton";
+            saveToolStripButton.Size = new System.Drawing.Size(46, 36);
+            saveToolStripButton.Text = "&Save";
+            saveToolStripButton.Click += saveToolStripButton_Click;
+            // 
+            // ScreenShotToolStripButton
+            // 
+            ScreenShotToolStripButton.DisplayStyle = System.Windows.Forms.ToolStripItemDisplayStyle.Image;
+            ScreenShotToolStripButton.Image = Properties.Resources.Camera;
+            ScreenShotToolStripButton.ImageTransparentColor = System.Drawing.Color.Magenta;
+            ScreenShotToolStripButton.Name = "ScreenShotToolStripButton";
+            ScreenShotToolStripButton.Size = new System.Drawing.Size(46, 36);
+            ScreenShotToolStripButton.Text = "Screenshots";
+            ScreenShotToolStripButton.Click += printToolStripButton_Click;
+            // 
+            // toolStripSeparator66
+            // 
+            toolStripSeparator66.Name = "toolStripSeparator66";
+            toolStripSeparator66.Size = new System.Drawing.Size(6, 42);
+            // 
+            // cutToolStripButton
+            // 
+            cutToolStripButton.DisplayStyle = System.Windows.Forms.ToolStripItemDisplayStyle.Image;
+            cutToolStripButton.Image = (System.Drawing.Image)resources.GetObject("cutToolStripButton.Image");
+            cutToolStripButton.ImageTransparentColor = System.Drawing.Color.Magenta;
+            cutToolStripButton.Name = "cutToolStripButton";
+            cutToolStripButton.Size = new System.Drawing.Size(46, 36);
+            cutToolStripButton.Text = "C&ut";
+            // 
+            // copyToolStripButton
+            // 
+            copyToolStripButton.DisplayStyle = System.Windows.Forms.ToolStripItemDisplayStyle.Image;
+            copyToolStripButton.Image = (System.Drawing.Image)resources.GetObject("copyToolStripButton.Image");
+            copyToolStripButton.ImageTransparentColor = System.Drawing.Color.Magenta;
+            copyToolStripButton.Name = "copyToolStripButton";
+            copyToolStripButton.Size = new System.Drawing.Size(46, 36);
+            copyToolStripButton.Text = "&Copy Mod Filename";
+            copyToolStripButton.Click += copyToolStripButton_Click;
+            // 
+            // pasteToolStripButton
+            // 
+            pasteToolStripButton.DisplayStyle = System.Windows.Forms.ToolStripItemDisplayStyle.Image;
+            pasteToolStripButton.Image = (System.Drawing.Image)resources.GetObject("pasteToolStripButton.Image");
+            pasteToolStripButton.ImageTransparentColor = System.Drawing.Color.Magenta;
+            pasteToolStripButton.Name = "pasteToolStripButton";
+            pasteToolStripButton.Size = new System.Drawing.Size(46, 36);
+            pasteToolStripButton.Text = "&Paste";
+            // 
+            // toolStripSeparator67
+            // 
+            toolStripSeparator67.Name = "toolStripSeparator67";
+            toolStripSeparator67.Size = new System.Drawing.Size(6, 42);
+            // 
+            // helpToolStripButton
+            // 
+            helpToolStripButton.DisplayStyle = System.Windows.Forms.ToolStripItemDisplayStyle.Image;
+            helpToolStripButton.Image = (System.Drawing.Image)resources.GetObject("helpToolStripButton.Image");
+            helpToolStripButton.ImageTransparentColor = System.Drawing.Color.Magenta;
+            helpToolStripButton.Name = "helpToolStripButton";
+            helpToolStripButton.Size = new System.Drawing.Size(46, 36);
+            helpToolStripButton.Text = "He&lp";
+            helpToolStripButton.Click += helpToolStripButton_Click;
+            // 
+            // toolStripRun
+            // 
+            toolStripRun.DisplayStyle = System.Windows.Forms.ToolStripItemDisplayStyle.Image;
+            toolStripRun.Image = Properties.Resources.Run;
+            toolStripRun.ImageTransparentColor = System.Drawing.Color.Magenta;
+            toolStripRun.Name = "toolStripRun";
+            toolStripRun.Size = new System.Drawing.Size(46, 36);
+            toolStripRun.Text = "Run";
+            toolStripRun.ToolTipText = "Run Game";
+            toolStripRun.Click += toolStripRun_Click;
             // 
             // openFileDialog1
             // 
@@ -3036,12 +3169,17 @@
             toolStripClearLogRow.Text = "Clear";
             toolStripClearLogRow.Click += toolStripClearLogRow_Click;
             // 
+            // toolStripSeparator68
+            // 
+            toolStripSeparator68.Name = "toolStripSeparator68";
+            toolStripSeparator68.Size = new System.Drawing.Size(6, 42);
+            // 
             // frmLoadOrder
             // 
             AutoScaleDimensions = new System.Drawing.SizeF(192F, 192F);
             AutoScaleMode = System.Windows.Forms.AutoScaleMode.Dpi;
             AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
-            ClientSize = new System.Drawing.Size(1874, 929);
+            ClientSize = new System.Drawing.Size(1874, 1189);
             Controls.Add(progressBar1);
             Controls.Add(tableLayoutPanel1);
             Controls.Add(statusStrip1);
@@ -3066,6 +3204,8 @@
             menuStrip1.PerformLayout();
             flowLayoutPanel1.ResumeLayout(false);
             flowLayoutPanel1.PerformLayout();
+            toolStrip1.ResumeLayout(false);
+            toolStrip1.PerformLayout();
             contextMenuLogRow.ResumeLayout(false);
             ResumeLayout(false);
             PerformLayout();
@@ -3308,23 +3448,6 @@
         private System.Windows.Forms.ToolStripMenuItem appSettingsToolStripMenuItem1;
         private System.Windows.Forms.ToolStripMenuItem displayAllSettingsToolStripMenuItem;
         private System.Windows.Forms.ToolStripMenuItem generateTestPluginstxtToolStripMenuItem;
-        private System.Windows.Forms.FlowLayoutPanel flowLayoutPanel1;
-        private System.Windows.Forms.Button btnUp;
-        private System.Windows.Forms.Button btnDown;
-        private System.Windows.Forms.Button btnTop;
-        private System.Windows.Forms.Button btnBottom;
-        private System.Windows.Forms.TextBox txtSearchBox;
-        private System.Windows.Forms.CheckBox chkProfile;
-        private System.Windows.Forms.ComboBox cmbProfile;
-        private System.Windows.Forms.Button btnSave;
-        private System.Windows.Forms.Button btnActiveOnly;
-        private System.Windows.Forms.Button btnRefresh;
-        private System.Windows.Forms.Button btnUpdate;
-        private System.Windows.Forms.Button btnLoot;
-        private System.Windows.Forms.Button btnRun;
-        private System.Windows.Forms.Button btnLog;
-        private System.Windows.Forms.Button btnCancel;
-        private System.Windows.Forms.Button btnQuit;
         private System.Windows.Forms.ToolStripMenuItem moveUnusedModsOutOfDataDirectoryToolStripMenuItem;
         private System.Windows.Forms.ToolStripSeparator toolStripSeparator50;
         private System.Windows.Forms.ToolStripMenuItem detectToolStripMenuItem;
@@ -3356,7 +3479,6 @@
         private System.Windows.Forms.ToolStripMenuItem rowHighlightToolStripMenuItem;
         private System.Windows.Forms.ToolStripSeparator toolStripSeparator56;
         private System.Windows.Forms.ToolStripMenuItem testToolStripMenuItem1;
-        private System.Windows.Forms.Button btnGroups;
         private System.Windows.Forms.ToolStripMenuItem toolStripMenuDuplicateRename;
         private System.Windows.Forms.ToolStripMenuItem exportToolStripMenuItem;
         private System.Windows.Forms.ToolStripMenuItem toolStripMenuExportActive;
@@ -3367,9 +3489,7 @@
         private System.Windows.Forms.ToolStripSeparator toolStripSeparator57;
         private System.Windows.Forms.ToolStripMenuItem sequenceToolStripMenuItem;
         private System.Windows.Forms.ToolStripMenuItem blockedOnlyToolStripMenuItem;
-        private System.Windows.Forms.Button btnFindNext;
         private System.Windows.Forms.ToolStripMenuItem moveUnusedModsBackToDataDirectoryToolStripMenuItem;
-        private System.Windows.Forms.Button btnToggleMod;
         private System.Windows.Forms.ToolStripMenuItem enableAllCreationsModsOnlyToolStripMenuItem;
         private System.Windows.Forms.ToolStripMenuItem disableAllCreationsModsToolStripMenuItem;
         private System.Windows.Forms.ToolStripMenuItem generateUpdateFilesForGameUpdateToolStripMenuItem;
@@ -3386,9 +3506,7 @@
         private System.Windows.Forms.ToolStripSeparator toolStripSeparator62;
         private System.Windows.Forms.ToolStripMenuItem toolStripMenuAddToProfile;
         private System.Windows.Forms.ToolStripMenuItem toolStripMenuRemoveFromAllProfiles;
-        private System.Windows.Forms.CheckBox chkFindFiltered;
         private System.Windows.Forms.ToolStripMenuItem extractModToolStripMenuItem;
-        private System.Windows.Forms.CheckBox chkShowOnly;
         private System.Windows.Forms.ToolStripMenuItem profileManagementToolStripMenuItem;
         private System.Windows.Forms.ToolStripMenuItem editConsoleHotkeys;
         private System.Windows.Forms.ToolStripMenuItem gameDirectoryToolStripMenuItem;
@@ -3426,5 +3544,41 @@
         private System.Windows.Forms.DataGridViewTextBoxColumn Blocked;
         private System.Windows.Forms.DataGridViewTextBoxColumn LastModified;
         private System.Windows.Forms.ToolStripMenuItem sFSELogsToolStripMenuItem;
+        private System.Windows.Forms.ToolStrip toolStrip1;
+        private System.Windows.Forms.ToolStripButton InstallToolStripButton;
+        private System.Windows.Forms.ToolStripButton openToolStripButton;
+        private System.Windows.Forms.ToolStripButton saveToolStripButton;
+        private System.Windows.Forms.ToolStripButton ScreenShotToolStripButton;
+        private System.Windows.Forms.ToolStripSeparator toolStripSeparator66;
+        private System.Windows.Forms.ToolStripButton cutToolStripButton;
+        private System.Windows.Forms.ToolStripButton copyToolStripButton;
+        private System.Windows.Forms.ToolStripButton pasteToolStripButton;
+        private System.Windows.Forms.ToolStripSeparator toolStripSeparator67;
+        private System.Windows.Forms.ToolStripButton helpToolStripButton;
+        private System.Windows.Forms.FlowLayoutPanel flowLayoutPanel1;
+        private System.Windows.Forms.Button btnUp;
+        private System.Windows.Forms.Button btnDown;
+        private System.Windows.Forms.Button btnTop;
+        private System.Windows.Forms.Button btnBottom;
+        private System.Windows.Forms.Button btnToggleMod;
+        private System.Windows.Forms.CheckBox chkFindFiltered;
+        private System.Windows.Forms.CheckBox chkShowOnly;
+        private System.Windows.Forms.TextBox txtSearchBox;
+        private System.Windows.Forms.Button btnFindNext;
+        private System.Windows.Forms.CheckBox chkProfile;
+        private System.Windows.Forms.ComboBox cmbProfile;
+        private System.Windows.Forms.Button btnSave;
+        private System.Windows.Forms.Button btnActiveOnly;
+        private System.Windows.Forms.Button btnGroups;
+        private System.Windows.Forms.Button btnLog;
+        private System.Windows.Forms.Button btnRefresh;
+        private System.Windows.Forms.Button btnUpdate;
+        private System.Windows.Forms.Button btnLoot;
+        private System.Windows.Forms.Button btnRun;
+        private System.Windows.Forms.Button btnCancel;
+        private System.Windows.Forms.Button btnQuit;
+        private System.Windows.Forms.ToolStripMenuItem showToolbarToolStripMenuItem;
+        private System.Windows.Forms.ToolStripButton toolStripRun;
+        private System.Windows.Forms.ToolStripSeparator toolStripSeparator68;
     }
 }

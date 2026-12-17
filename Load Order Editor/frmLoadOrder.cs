@@ -1046,7 +1046,7 @@ namespace hstCMM
         private void btnSave_Click(object sender, EventArgs e)
         {
             SavePlugins();
-            SaveSettings();
+            //SaveSettings();
             dataGridView1.Focus();
         }
 
@@ -2404,9 +2404,9 @@ namespace hstCMM
             rtbLog.Visible = false;
             rtbLog.Dock = DockStyle.None;
             rtbLog.Height = 0;
-            tableLayoutPanel1.RowStyles[1].SizeType = SizeType.Percent; // Set datagrid display height
-            tableLayoutPanel1.RowStyles[1].Height = 100f;
-            tableLayoutPanel1.RowStyles[2].SizeType = SizeType.AutoSize; // Set log display height
+            tableLayoutPanel1.RowStyles[2].SizeType = SizeType.Percent; // Set datagrid display height
+            tableLayoutPanel1.RowStyles[2].Height = 100f;
+            tableLayoutPanel1.RowStyles[3].SizeType = SizeType.AutoSize; // Set log display height
             ResizeForm();
         }
 
@@ -4196,8 +4196,12 @@ namespace hstCMM
             int desiredWidth = totalWidth + 50;
             if (desiredWidth < flowLayoutPanel1.Width + 50)
                 desiredWidth = flowLayoutPanel1.Width + 50;
-            int desiredHeight = totalHeight + menuStrip1.Height + rtbLog.Height + flowLayoutPanel1.Height +
+            int desiredHeight = totalHeight + menuStrip1.Height + flowLayoutPanel1.Height +
                 statusStrip1.Height + SystemInformation.CaptionHeight + SystemInformation.BorderSize.Height;
+            if (toolStrip1.Visible)
+                desiredHeight += toolStrip1.Height;
+            if (rtbLog.Visible)
+                desiredHeight += rtbLog.Height;
 
             // Clamp to screen working area
             System.Drawing.Rectangle screenBounds = Screen.FromControl(this).WorkingArea;
@@ -4972,15 +4976,13 @@ The game will delete your Plugins.txt file if it doesn't find any mods", "Plugin
             if (!Properties.Settings.Default.LogWindow)
                 return;
 
-            tableLayoutPanel1.RowStyles[1].SizeType = SizeType.Percent; // Set datagrid display height
-            tableLayoutPanel1.RowStyles[1].Height = 85f;
-            tableLayoutPanel1.RowStyles[2].SizeType = SizeType.Percent; // Set log display height
-            tableLayoutPanel1.RowStyles[2].Height = 15f;
+            tableLayoutPanel1.RowStyles[2].SizeType = SizeType.Percent; // Set datagrid display height
+            tableLayoutPanel1.RowStyles[2].Height = 85f;
+            tableLayoutPanel1.RowStyles[3].SizeType = SizeType.Percent; // Set log display height
+            tableLayoutPanel1.RowStyles[3].Height = 15f;
             rtbLog.Visible = true;
             rtbLog.Dock = DockStyle.Fill;
             ResizeForm();
-            //DebugLog($"Log window height: {tableLayoutPanel1.RowStyles[2].Height.ToString()}%");
-            //rtbLog.ScrollToCaret();
         }
 
         private void SetUpMenus()
@@ -5025,7 +5027,10 @@ The game will delete your Plugins.txt file if it doesn't find any mods", "Plugin
             buttonsToolStripMenuItem.Checked = Properties.Settings.Default.Buttons;
             if (!buttonsToolStripMenuItem.Checked)
                 ToggleButtons(false);
-            ;
+
+            showToolbarToolStripMenuItem.Checked = Properties.Settings.Default.ToolBar;
+            if (showToolbarToolStripMenuItem.Checked)
+                toolStrip1.Visible = true;
             /*fullScreenToolStripMenuItem.Checked = Properties.Settings.Default.FullScreen;
             if (fullScreenToolStripMenuItem.Checked)
                 FullScreen();*/
@@ -7140,7 +7145,8 @@ The game will delete your Plugins.txt file if it doesn't find any mods", "Plugin
 
         private void screenshotsToolStripMenuItem_Click(object sender, EventArgs e)
         {
-            Tools.OpenDirectory(System.IO.Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.MyDocuments), "My Games", GameName, "Data\\Textures\\Photos"));
+            Tools.OpenDirectory(System.IO.Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.MyDocuments),
+                "My Games", GameName, "Data\\Textures\\Photos"));
         }
 
         private void undoRowMoveToolStripMenuItem_Click(object sender, EventArgs e)
@@ -7520,14 +7526,18 @@ This function is only meant to be used on mods with empty .esm files",
         {
             Tools.OpenDirectory(GamePath);
         }
-
-        private void copyModFilenameToolStripMenuItem_Click(object sender, EventArgs e)
+        private void CopyModFileName()
         {
             if (dataGridView1.CurrentRow is not null)
             {
                 sbar($"{dataGridView1.CurrentRow.Cells["PluginName"].Value.ToString()} copied to clipboard");
                 Clipboard.SetText(dataGridView1.SelectedCells[2].Value.ToString());
             }
+
+        }
+        private void copyModFilenameToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            CopyModFileName();
         }
 
         private void ShowKeyMap()
@@ -7765,6 +7775,51 @@ This function is only meant to be used on mods with empty .esm files",
                 return;
             }
             Tools.OpenDirectory(tempstr);
+        }
+
+        private void openToolStripButton_Click(object sender, EventArgs e)
+        {
+            Tools.OpenDirectory(System.IO.Path.Combine(GamePath, "Data"));
+        }
+
+        private void saveToolStripButton_Click(object sender, EventArgs e)
+        {
+            SavePlugins();
+            dataGridView1.Focus();
+        }
+
+        private void copyToolStripButton_Click(object sender, EventArgs e)
+        {
+            CopyModFileName();
+        }
+
+        private void helpToolStripButton_Click(object sender, EventArgs e)
+        {
+            Tools.ShowAbout();
+        }
+
+        private void showToolbarToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            toolStrip1.Visible = !toolStrip1.Visible;
+            showToolbarToolStripMenuItem.Checked = toolStrip1.Visible;
+            Properties.Settings.Default.ToolBar = showToolbarToolStripMenuItem.Checked;
+            ResizeForm();
+        }
+
+        private void printToolStripButton_Click(object sender, EventArgs e)
+        {
+            Tools.OpenDirectory(System.IO.Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.MyDocuments),
+                "My Games", GameName, "Data\\Textures\\Photos"));
+        }
+
+        private void newToolStripButton_Click(object sender, EventArgs e)
+        {
+            InstallMod();
+        }
+
+        private void toolStripRun_Click(object sender, EventArgs e)
+        {
+            RunGame();
         }
     }
 }

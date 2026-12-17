@@ -945,5 +945,17 @@ namespace hstCMM.Properties {
                 this["Buttons"] = value;
             }
         }
+        
+        [global::System.Configuration.UserScopedSettingAttribute()]
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
+        [global::System.Configuration.DefaultSettingValueAttribute("False")]
+        public bool ToolBar {
+            get {
+                return ((bool)(this["ToolBar"]));
+            }
+            set {
+                this["ToolBar"] = value;
+            }
+        }
     }
 }
