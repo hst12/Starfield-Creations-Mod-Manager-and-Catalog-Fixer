@@ -5028,8 +5028,8 @@ The game will delete your Plugins.txt file if it doesn't find any mods", "Plugin
             if (!buttonsToolStripMenuItem.Checked)
                 ToggleButtons(false);
 
-            showToolbarToolStripMenuItem.Checked = Properties.Settings.Default.ToolBar;
-            if (showToolbarToolStripMenuItem.Checked)
+            showToolStripToolStripMenuItem.Checked = Properties.Settings.Default.ToolBar;
+            if (showToolStripToolStripMenuItem.Checked)
                 toolStrip1.Visible = true;
             /*fullScreenToolStripMenuItem.Checked = Properties.Settings.Default.FullScreen;
             if (fullScreenToolStripMenuItem.Checked)
@@ -7801,8 +7801,8 @@ This function is only meant to be used on mods with empty .esm files",
         private void showToolbarToolStripMenuItem_Click(object sender, EventArgs e)
         {
             toolStrip1.Visible = !toolStrip1.Visible;
-            showToolbarToolStripMenuItem.Checked = toolStrip1.Visible;
-            Properties.Settings.Default.ToolBar = showToolbarToolStripMenuItem.Checked;
+            showToolStripToolStripMenuItem.Checked = toolStrip1.Visible;
+            Properties.Settings.Default.ToolBar = showToolStripToolStripMenuItem.Checked;
             ResizeForm();
         }
 
@@ -7820,6 +7820,27 @@ This function is only meant to be used on mods with empty .esm files",
         private void toolStripRun_Click(object sender, EventArgs e)
         {
             RunGame();
+        }
+
+        private void toolStripExit_Click(object sender, EventArgs e)
+        {
+            System.Windows.Forms.Application.Exit();
+        }
+
+        private void toolStripUpdate_Click(object sender, EventArgs e)
+        {
+            DoUpdate();
+        }
+
+        private void toolStripSort_Click(object sender, EventArgs e)
+        {
+            RunLOOT(true);
+            dataGridView1.Focus();
+        }
+
+        private void toolStripRefresh_Click(object sender, EventArgs e)
+        {
+            RefreshDatagrid();
         }
     }
 }
